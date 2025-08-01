@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fun with Randomness</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🎲 Fun with Randomness</h1>
+    <p>Creative tools for fun, mood boosting, and daily utility</p>
+  </header>
+
+  <main class="tools">
+
+    <div class="card card-quote">
+      <h2>💬 Inspirational Quote</h2>
+      <p id="quote">Click below to get inspired.</p>
+      <div class="buttons">
+        <button onclick="generateQuote()">New Quote</button>
+        <button onclick="copyText('quote')">Copy</button>
+      </div>
+    </div>
+
+    <div class="card card-background">
+      <h2>🎨 Mood Background</h2>
+      <p>Tap to change page color mood</p>
+      <button onclick="changeBackground()">Change Background</button>
+    </div>
+
+    <div class="card card-password">
+      <h2>🔐 Password Generator</h2>
+      <input type="text" id="password" readonly />
+      <div class="buttons">
+        <button onclick="generatePassword()">Generate</button>
+        <button onclick="copyText('password')">Copy</button>
+      </div>
+    </div>
+
+    <div class="card card-emoji">
+      <h2>😊 Random Emoji</h2>
+      <p id="emoji">Click to smile 😄</p>
+      <button onclick="generateEmoji()">New Emoji</button>
+    </div>
+
+    <div class="card card-fact">
+      <h2>📚 Fun Fact</h2>
+      <p id="fact">Click to learn something fun!</p>
+      <button onclick="generateFact()">New Fact</button>
+    </div>
+
+    <div class="card card-joke">
+      <h2>😂 Dad Joke</h2>
+      <p id="joke">Click to laugh!</p>
+      <button onclick="generateJoke()">Tell Me a Joke</button>
+    </div>
+
+    <div class="card card-fortune">
+      <h2>🔮 Fortune Teller</h2>
+      <p id="fortune">Your fortune awaits...</p>
+      <button onclick="generateFortune()">Reveal Fortune</button>
+    </div>
+
+    <div class="card card-confetti">
+      <h2>🎉 Confetti</h2>
+      <p>Click to celebrate!</p>
+      <button onclick="launchConfetti()">Boom!</button>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>✨ Created with HTML, CSS, JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
